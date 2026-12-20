@@ -1,0 +1,6 @@
+{
+  "name": "TicketGate — Mutex Lock Ticket Check Simulator",
+  "description": "An interactive ticket booking and concurrency simulator demonstrating mutual exclusion, mutex locks, critical sections, and race conditions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
